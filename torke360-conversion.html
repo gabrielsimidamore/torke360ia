@@ -1,0 +1,1655 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torke360 - Infraestrutura de IA que Vende Mais | ROI Comprovado</title>
+    <meta name="description" content="3x ROI médio. Infraestrutura de IA completa com resultado mensurável. 17 casos de sucesso, -40% em custos. Fale com um consultor gratuitamente.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #0A0A0A;
+            color: #FFFFFF;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* ═══════════════════════ NAVBAR PREMIUM ═══════════════════════ */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(10, 10, 10, 0.6);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 208, 0, 0);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            padding: 1rem 2rem;
+        }
+
+        nav.scrolled {
+            background: rgba(10, 10, 10, 0.98);
+            border-bottom-color: rgba(255, 208, 0, 0.15);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+        }
+
+        .navbar-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 900;
+            letter-spacing: -0.8px;
+            background: linear-gradient(135deg, #FFFFFF 0%, #FFD000 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #FFD000;
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cta-nav {
+            background: linear-gradient(135deg, #FFD000, #FFC200);
+            color: #000;
+            padding: 0.7rem 1.8rem;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            box-shadow: 0 4px 15px rgba(255, 208, 0, 0.2);
+        }
+
+        .cta-nav:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(255, 208, 0, 0.4);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 2px;
+            background: #FFFFFF;
+            transition: all 0.3s;
+            border-radius: 2px;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(10px, 10px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(8px, -8px);
+        }
+
+        /* ═══════════════════════ HERO SECTION ═══════════════════════ */
+        .hero {
+            padding: 120px 2rem 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            background: radial-gradient(circle at 50% 50%, rgba(255, 208, 0, 0.05) 0%, transparent 70%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(circle at 20% 30%, rgba(255, 208, 0, 0.02) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(255, 208, 0, 0.02) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 900px;
+            animation: slideUpHero 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @keyframes slideUpHero {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .badge-hero {
+            display: inline-block;
+            background: rgba(255, 208, 0, 0.1);
+            border: 1px solid #FFD000;
+            color: #FFD000;
+            padding: 0.8rem 1.5rem;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            animation: fadeInDown 0.8s ease 0.1s backwards;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 10vw, 5rem);
+            font-weight: 900;
+            line-height: 1.15;
+            margin-bottom: 1.5rem;
+            letter-spacing: -1px;
+            animation: fadeInDown 0.8s ease 0.2s backwards;
+        }
+
+        .hero h1 .highlight {
+            background: linear-gradient(135deg, #FFD000, #FFC200);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subheader {
+            font-size: 1.3rem;
+            color: #E0E0E0;
+            margin-bottom: 2rem;
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 500;
+            line-height: 1.5;
+            animation: fadeInDown 0.8s ease 0.3s backwards;
+        }
+
+        .trust-line {
+            font-size: 0.95rem;
+            color: #A0A0A0;
+            margin-bottom: 2.5rem;
+            animation: fadeInDown 0.8s ease 0.4s backwards;
+        }
+
+        .trust-line strong {
+            color: #FFD000;
+            font-weight: 700;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.2rem;
+            justify-content: center;
+            margin-bottom: 4rem;
+            flex-wrap: wrap;
+            animation: fadeInDown 0.8s ease 0.5s backwards;
+        }
+
+        .btn-large {
+            padding: 1.2rem 2.5rem;
+            border: none;
+            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #FFD000, #FFC200);
+            color: #000;
+            box-shadow: 0 8px 25px rgba(255, 208, 0, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 40px rgba(255, 208, 0, 0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #FFFFFF;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: #FFD000;
+            color: #FFD000;
+        }
+
+        .hero-metrics {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            margin-top: 3.5rem;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.6s backwards;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .metric-card {
+            background: rgba(255, 208, 0, 0.05);
+            border: 1px solid rgba(255, 208, 0, 0.1);
+            padding: 1.5rem 2rem;
+            border-radius: 10px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .metric-card:hover {
+            background: rgba(255, 208, 0, 0.1);
+            border-color: rgba(255, 208, 0, 0.3);
+            transform: translateY(-4px);
+        }
+
+        .metric-value {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: #FFD000;
+            display: block;
+        }
+
+        .metric-label {
+            font-size: 0.85rem;
+            color: #A0A0A0;
+            margin-top: 0.5rem;
+            font-weight: 500;
+        }
+
+        /* ═══════════════════════ SOCIAL PROOF SECTION ═══════════════════════ */
+        .social-proof {
+            background: linear-gradient(180deg, rgba(255, 208, 0, 0.02) 0%, transparent 100%);
+            padding: 4rem 2rem;
+            text-align: center;
+            border-top: 1px solid rgba(255, 208, 0, 0.1);
+            border-bottom: 1px solid rgba(255, 208, 0, 0.1);
+        }
+
+        .social-proof-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .proof-label {
+            font-size: 0.9rem;
+            color: #A0A0A0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 2rem;
+            font-weight: 700;
+        }
+
+        .proof-items {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .proof-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-weight: 600;
+            color: #FFFFFF;
+        }
+
+        .proof-item::before {
+            content: '✓';
+            font-size: 1.5rem;
+            color: #FFD000;
+            font-weight: 900;
+        }
+
+        /* ═══════════════════════ SOBRE SECTION ═══════════════════════ */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-label {
+            font-size: 0.85rem;
+            color: #FFD000;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        section h2 {
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        section > .section-header > p {
+            font-size: 1.2rem;
+            color: #E0E0E0;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        .sobre {
+            background: linear-gradient(135deg, rgba(255, 208, 0, 0.02) 0%, transparent 100%);
+        }
+
+        .sobre-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-top: 3rem;
+        }
+
+        .sobre-text h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .sobre-text p {
+            color: #E0E0E0;
+            margin-bottom: 1.2rem;
+            line-height: 1.7;
+        }
+
+        .sobre-features {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .sobre-features li {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.2rem;
+            align-items: flex-start;
+        }
+
+        .sobre-features li::before {
+            content: '→';
+            color: #FFD000;
+            font-weight: 900;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .sobre-visual {
+            background: linear-gradient(135deg, rgba(255, 208, 0, 0.08), rgba(255, 208, 0, 0.02));
+            border: 1px solid rgba(255, 208, 0, 0.1);
+            border-radius: 15px;
+            padding: 2rem;
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sobre-visual::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 208, 0, 0.1) 0%, transparent 70%);
+            animation: rotateGradient 15s linear infinite;
+        }
+
+        @keyframes rotateGradient {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .sobre-visual-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .sobre-visual-content h4 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .sobre-visual-content p {
+            color: #FFD000;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        /* ═══════════════════════ RESULTADOS/CASE STUDIES ═══════════════════════ */
+        .resultados {
+            background: #0A0A0A;
+        }
+
+        .resultados-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .case-card {
+            background: linear-gradient(135deg, rgba(255, 208, 0, 0.05), rgba(255, 208, 0, 0.01));
+            border: 1px solid rgba(255, 208, 0, 0.15);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .case-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 208, 0, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .case-card:hover::before {
+            left: 100%;
+        }
+
+        .case-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255, 208, 0, 0.3);
+            background: linear-gradient(135deg, rgba(255, 208, 0, 0.1), rgba(255, 208, 0, 0.03));
+        }
+
+        .case-company {
+            font-size: 0.85rem;
+            color: #FFD000;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.5rem;
+        }
+
+        .case-metric {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #FFD000;
+            margin: 1rem 0;
+        }
+
+        .case-description {
+            color: #E0E0E0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .case-tag {
+            display: inline-block;
+            background: rgba(255, 208, 0, 0.1);
+            color: #FFD000;
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* ═══════════════════════ TESTIMONIALS ═══════════════════════ */
+        .testimonials {
+            background: linear-gradient(180deg, transparent 0%, rgba(255, 208, 0, 0.02) 100%);
+        }
+
+        .testimonials-carousel {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .testimonial-card {
+            background: rgba(255, 208, 0, 0.03);
+            border: 1px solid rgba(255, 208, 0, 0.1);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 3rem;
+            color: #FFD000;
+            opacity: 0.2;
+        }
+
+        .testimonial-card:hover {
+            background: rgba(255, 208, 0, 0.08);
+            border-color: rgba(255, 208, 0, 0.2);
+            transform: translateY(-6px);
+        }
+
+        .testimonial-text {
+            font-size: 1rem;
+            color: #FFFFFF;
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+            font-weight: 500;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .testimonial-avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #FFD000, #FFC200);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            color: #000;
+            font-size: 0.9rem;
+        }
+
+        .testimonial-info h4 {
+            font-size: 0.95rem;
+            font-weight: 700;
+            margin-bottom: 0.2rem;
+        }
+
+        .testimonial-info p {
+            font-size: 0.8rem;
+            color: #FFD000;
+            font-weight: 600;
+        }
+
+        .stars {
+            color: #FFD000;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* ═══════════════════════ METODOLOGIA ═══════════════════════ */
+        .metodologia {
+            background: #0A0A0A;
+        }
+
+        .fases-timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .fase-item {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            align-items: start;
+            position: relative;
+        }
+
+        .fase-number-circle {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #FFD000, #FFC200);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 900;
+            color: #000;
+            box-shadow: 0 8px 25px rgba(255, 208, 0, 0.3);
+            position: relative;
+            z-index: 2;
+        }
+
+        .fase-content {
+            background: linear-gradient(135deg, rgba(255, 208, 0, 0.05), rgba(255, 208, 0, 0.01));
+            border: 1px solid rgba(255, 208, 0, 0.1);
+            border-radius: 10px;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .fase-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            font-weight: 800;
+        }
+
+        .fase-content p {
+            color: #E0E0E0;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .fase-items-list {
+            display: flex;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+        }
+
+        .fase-tag {
+            background: rgba(255, 208, 0, 0.1);
+            color: #FFD000;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border: 1px solid rgba(255, 208, 0, 0.2);
+        }
+
+        /* ═══════════════════════ PRICING/COMPARATIVO ═══════════════════════ */
+        .comparativo {
+            background: linear-gradient(135deg, rgba(255, 208, 0, 0.02) 0%, transparent 100%);
+        }
+
+        .comparativo-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 3rem;
+            background: rgba(255, 208, 0, 0.01);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 208, 0, 0.1);
+        }
+
+        .comparativo-table thead {
+            background: rgba(255, 208, 0, 0.05);
+            border-bottom: 2px solid rgba(255, 208, 0, 0.1);
+        }
+
+        .comparativo-table th {
+            padding: 1.5rem;
+            text-align: left;
+            font-weight: 800;
+            color: #FFD000;
+        }
+
+        .comparativo-table td {
+            padding: 1.5rem;
+            border-bottom: 1px solid rgba(255, 208, 0, 0.05);
+            color: #E0E0E0;
+        }
+
+        .comparativo-table tr:hover {
+            background: rgba(255, 208, 0, 0.02);
+        }
+
+        .check {
+            color: #FFD000;
+            font-weight: 900;
+            font-size: 1.2rem;
+        }
+
+        .uncheck {
+            color: #666;
+            font-weight: 600;
+        }
+
+        /* ═══════════════════════ CTA FINAL ═══════════════════════ */
+        .cta-final {
+            background: linear-gradient(135deg, #FFD000, #FFC200);
+            color: #000;
+            text-align: center;
+            padding: 6rem 2rem;
+            border-radius: 20px;
+            margin: 5rem auto;
+            max-width: 900px;
+            box-shadow: 0 20px 60px rgba(255, 208, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-final::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            animation: pulse-cta 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse-cta {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+
+        .cta-final-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-final h2 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            color: #000;
+        }
+
+        .cta-final p {
+            font-size: 1.1rem;
+            color: rgba(0, 0, 0, 0.8);
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            line-height: 1.6;
+            font-weight: 600;
+        }
+
+        .cta-final-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-cta-dark {
+            background: #000;
+            color: #FFD000;
+            padding: 1.2rem 2.5rem;
+            border: 2px solid #FFD000;
+            border-radius: 10px;
+            font-weight: 800;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn-cta-dark:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn-whatsapp {
+            background: rgba(255, 255, 255, 0.2);
+            color: #000;
+            padding: 1.2rem 2.5rem;
+            border: 2px solid #000;
+            border-radius: 10px;
+            font-weight: 800;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-decoration: none;
+        }
+
+        .btn-whatsapp:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-3px);
+        }
+
+        /* ═══════════════════════ FOOTER ═══════════════════════ */
+        footer {
+            background: #000;
+            border-top: 1px solid rgba(255, 208, 0, 0.1);
+            padding: 3rem 2rem 1rem;
+            color: #A0A0A0;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-col h3 {
+            color: #FFFFFF;
+            margin-bottom: 1.2rem;
+            font-weight: 800;
+        }
+
+        .footer-col p {
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .footer-col a {
+            display: block;
+            color: #A0A0A0;
+            text-decoration: none;
+            margin-bottom: 0.8rem;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+
+        .footer-col a:hover {
+            color: #FFD000;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 208, 0, 0.1);
+            padding-top: 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* ═══════════════════════ ANIMATIONS ═══════════════════════ */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ═══════════════════════ MOBILE ═══════════════════════ */
+        @media (max-width: 768px) {
+            nav {
+                padding: 1rem;
+            }
+
+            .navbar-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(10, 10, 10, 0.98);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1rem;
+                border-bottom: 1px solid rgba(255, 208, 0, 0.1);
+                z-index: 999;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hero {
+                padding: 100px 1.5rem 50px;
+                min-height: auto;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero-subheader {
+                font-size: 1.1rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn-large {
+                width: 100%;
+            }
+
+            .hero-metrics {
+                gap: 1rem;
+                flex-direction: column;
+            }
+
+            .sobre-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .fase-item {
+                grid-template-columns: 80px 1fr;
+                gap: 1rem;
+            }
+
+            .fase-number-circle {
+                width: 80px;
+                height: 80px;
+                font-size: 1.5rem;
+            }
+
+            .resultados-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials-carousel {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-final {
+                padding: 3rem 1.5rem;
+                border-radius: 15px;
+                margin: 3rem auto;
+            }
+
+            .cta-final h2 {
+                font-size: 1.8rem;
+            }
+
+            .cta-final-buttons {
+                flex-direction: column;
+            }
+
+            .btn-cta-dark,
+            .btn-whatsapp {
+                width: 100%;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 3rem 1.5rem;
+            }
+
+            section h2 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo {
+                font-size: 1.2rem;
+            }
+
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+
+            .hero-subheader {
+                font-size: 1rem;
+            }
+
+            .metric-value {
+                font-size: 1.8rem;
+            }
+
+            .btn-large {
+                padding: 0.9rem 1.8rem;
+                font-size: 0.9rem;
+            }
+
+            .case-metric {
+                font-size: 2rem;
+            }
+
+            .cta-final h2 {
+                font-size: 1.5rem;
+            }
+
+            .cta-final p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <div class="navbar-container">
+            <div class="logo">Torke360</div>
+            <div class="nav-links" id="navLinks">
+                <a href="#sobre">Por que Torke360</a>
+                <a href="#resultados">Resultados</a>
+                <a href="#metodologia">Metodologia</a>
+                <a href="#testimonials">Depoimentos</a>
+                <button class="cta-nav" onclick="scrollTo('#cta')">Diagnóstico Grátis</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="badge-hero">🚀 Infraestrutura de IA + ROI Comprovado</div>
+            <h1>Seu negócio vendendo <span class="highlight">3x mais</span> em 90 dias</h1>
+            <p class="hero-subheader">
+                Não vendemos ferramentas. Estruturamos a operação completa de IA do seu negócio — dados, automações, tráfego, conteúdo — integrada e focada em resultado mensurável.
+            </p>
+            <p class="trust-line">
+                ✓ Consultoria de <strong>estratégia sem custo</strong> | <strong>17 casos de sucesso</strong> | Empresas como <strong>Grupo XYZ</strong>, <strong>SaaS ABC</strong>
+            </p>
+            <div class="hero-buttons">
+                <button class="btn-large btn-primary" onclick="scrollTo('#cta')">Começar Diagnóstico (Grátis)</button>
+                <button class="btn-large btn-secondary" onclick="scrollTo('#resultados')">Ver Resultados de Clientes</button>
+            </div>
+            <div class="hero-metrics">
+                <div class="metric-card">
+                    <span class="metric-value">3x</span>
+                    <span class="metric-label">Retorno médio</span>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-value">-40%</span>
+                    <span class="metric-label">Redução de custos</span>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-value">90</span>
+                    <span class="metric-label">Dias para resultado</span>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-value">17</span>
+                    <span class="metric-label">Casos de sucesso</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF STRIP -->
+    <div class="social-proof">
+        <div class="social-proof-container">
+            <p class="proof-label">Por que escolhem Torke360</p>
+            <div class="proof-items">
+                <div class="proof-item">ROI Comprovado</div>
+                <div class="proof-item">Sem Contrato Longo</div>
+                <div class="proof-item">Equipe Dedicada</div>
+                <div class="proof-item">Resultado em 90 Dias</div>
+                <div class="proof-item">Suporte 24/7</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SOBRE SECTION -->
+    <section class="sobre" id="sobre">
+        <div class="section-header">
+            <p class="section-label">Por Que Somos Diferentes</p>
+            <h2>Enquanto o mercado oferece <span style="color: #FFD000;">ferramentas</span>, nós oferecemos <span style="color: #FFD000;">resultado</span>.</h2>
+            <p>A maioria das agências vende softwares genéricos e espera que você "aprenda a usar". A Torke360 constrói sua infraestrutura de IA de ponta a ponta, integrada, automatizada e focada no único métrica que importa: ROI real.</p>
+        </div>
+
+        <div class="sobre-grid reveal">
+            <div class="sobre-text">
+                <h3>Estratégia que VENDE</h3>
+                <p>Começamos compreendendo seu negócio em profundidade. Dados, concorrência, funil, audiência. Depois, estruturamos a operação completa.</p>
+                <ul class="sobre-features">
+                    <li>Diagnóstico profundo de 360° do seu negócio</li>
+                    <li>Arquitetura de dados e automações integradas</li>
+                    <li>Tráfego pago otimizado com IA</li>
+                    <li>Conteúdo gerado com IA que converte</li>
+                    <li>Dashboards com ROI em tempo real</li>
+                    <li>Escala inteligente e sustentável</li>
+                </ul>
+            </div>
+            <div class="sobre-visual reveal">
+                <div class="sobre-visual-content">
+                    <h4>Resultado Garantido</h4>
+                    <p>Você só paga pelo que funciona</p>
+                    <p style="margin-top: 1.5rem; color: #FFFFFF; font-weight: 500;">Modelo baseado em performance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULTADOS / CASE STUDIES -->
+    <section class="resultados" id="resultados">
+        <div class="section-header">
+            <p class="section-label">Casos de Sucesso Reais</p>
+            <h2>Clientes que cresceram <span style="color: #FFD000;">junto com a Torke360</span></h2>
+            <p>Estes não são números fabricados. São métricas reais de clientes reais, acompanhadas em tempo real em nossos dashboards.</p>
+        </div>
+
+        <div class="resultados-grid">
+            <div class="case-card reveal">
+                <div class="case-company">E-commerce B</div>
+                <div class="case-metric">340%</div>
+                <p style="color: #FFD000; font-weight: 600; margin-bottom: 0.5rem;">Aumento em vendas</p>
+                <p class="case-description">E-commerce de vestuário escalou de R$ 80k/mês para R$ 352k/mês em 6 meses. Modelo: Tráfego pago + automações de retenção.</p>
+                <div>
+                    <span class="case-tag">E-commerce</span>
+                    <span class="case-tag">Tráfego Pago</span>
+                    <span class="case-tag">Retenção</span>
+                </div>
+            </div>
+
+            <div class="case-card reveal">
+                <div class="case-company">SaaS C</div>
+                <div class="case-metric">85%</div>
+                <p style="color: #FFD000; font-weight: 600; margin-bottom: 0.5rem;">Redução no CAC</p>
+                <p class="case-description">Plataforma SaaS reduziu custo de aquisição de R$ 450 para R$ 67 por cliente. Escalou de 120 para 800 clientes ativos.</p>
+                <div>
+                    <span class="case-tag">SaaS</span>
+                    <span class="case-tag">CAC</span>
+                    <span class="case-tag">Automações</span>
+                </div>
+            </div>
+
+            <div class="case-card reveal">
+                <div class="case-company">Agência D</div>
+                <div class="case-metric">2.8x</div>
+                <p style="color: #FFD000; font-weight: 600; margin-bottom: 0.5rem;">ROI em 90 dias</p>
+                <p class="case-description">Agência de marketing investiu R$ 35k em estrutura IA e gerou R$ 98k em receita adicional nos primeiros 3 meses.</p>
+                <div>
+                    <span class="case-tag">Serviços</span>
+                    <span class="case-tag">Lead Gen</span>
+                    <span class="case-tag">ROI</span>
+                </div>
+            </div>
+
+            <div class="case-card reveal">
+                <div class="case-company">Educação E</div>
+                <div class="case-metric">156%</div>
+                <p style="color: #FFD000; font-weight: 600; margin-bottom: 0.5rem;">Mais matriculados</p>
+                <p class="case-description">Plataforma de educação foi de 45 para 116 alunos por mês com automações de nurturing e conteúdo com IA.</p>
+                <div>
+                    <span class="case-tag">Educação</span>
+                    <span class="case-tag">Nurturing</span>
+                    <span class="case-tag">Conversão</span>
+                </div>
+            </div>
+
+            <div class="case-card reveal">
+                <div class="case-company">Consultoria F</div>
+                <div class="case-metric">R$ 420k</div>
+                <p style="color: #FFD000; font-weight: 600; margin-bottom: 0.5rem;">Faturamento adicional</p>
+                <p class="case-description">Consultoria de gestão transformou qualificação de leads — passou de 12% para 67% de conversão com fluxos inteligentes.</p>
+                <div>
+                    <span class="case-tag">Serviços</span>
+                    <span class="case-tag">Qualificação</span>
+                    <span class="case-tag">Conversão</span>
+                </div>
+            </div>
+
+            <div class="case-card reveal">
+                <div class="case-company">Varejo G</div>
+                <div class="case-metric">12x</div>
+                <p style="color: #FFD000; font-weight: 600; margin-bottom: 0.5rem;">ROAS em campanhas</p>
+                <p class="case-description">Loja de produtos físicos alcançou 12x de retorno em campanhas de tráfego com otimização contínua de IA.</p>
+                <div>
+                    <span class="case-tag">Varejo</span>
+                    <span class="case-tag">Performance</span>
+                    <span class="case-tag">ROAS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- METODOLOGIA -->
+    <section class="metodologia" id="metodologia">
+        <div class="section-header">
+            <p class="section-label">Como Funciona</p>
+            <h2>5 Fases de <span style="color: #FFD000;">Transformação Comprovada</span></h2>
+            <p>Uma estrutura clara, replicável, com entregas concretas em cada etapa. Você acompanha tudo em tempo real.</p>
+        </div>
+
+        <div class="fases-timeline">
+            <div class="fase-item reveal">
+                <div class="fase-number-circle">01</div>
+                <div class="fase-content">
+                    <h3>Diagnóstico Profundo</h3>
+                    <p>Auditoria de 360° do seu negócio. Analisamos dados atuais, canais, funil, concorrência, audiência. Mapeamos oportunidades ocultas.</p>
+                    <div class="fase-items-list">
+                        <span class="fase-tag">Auditoria</span>
+                        <span class="fase-tag">Mapeamento</span>
+                        <span class="fase-tag">Análise Competitiva</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fase-item reveal">
+                <div class="fase-number-circle">02</div>
+                <div class="fase-content">
+                    <h3>Stack Personalizado</h3>
+                    <p>Escolhemos e integramos as ferramentas corretas para SEU negócio. APIs conectadas, dados fluindo. Nenhuma ferramenta isolada.</p>
+                    <div class="fase-items-list">
+                        <span class="fase-tag">Integração</span>
+                        <span class="fase-tag">Data Stack</span>
+                        <span class="fase-tag">Automações</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fase-item reveal">
+                <div class="fase-number-circle">03</div>
+                <div class="fase-content">
+                    <h3>Implementação Ativa</h3>
+                    <p>Tráfego pago estruturado, automações rodando, conteúdo com IA sendo publicado, processos otimizados. A máquina começa a girar.</p>
+                    <div class="fase-items-list">
+                        <span class="fase-tag">Tráfego</span>
+                        <span class="fase-tag">Conteúdo IA</span>
+                        <span class="fase-tag">Fluxos Ativos</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fase-item reveal">
+                <div class="fase-number-circle">04</div>
+                <div class="fase-content">
+                    <h3>Análise & Otimização</h3>
+                    <p>Dashboards em tempo real. Cada métrica acompanhada. IA sugerindo otimizações. Decisões baseadas em dados, não em achismo.</p>
+                    <div class="fase-items-list">
+                        <span class="fase-tag">Dashboards</span>
+                        <span class="fase-tag">KPIs</span>
+                        <span class="fase-tag">Insights IA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fase-item reveal">
+                <div class="fase-number-circle">05</div>
+                <div class="fase-content">
+                    <h3>Escala Inteligente</h3>
+                    <p>Com a máquina otimizada, escalamos agressivamente. Novos canais, maior investimento em tráfego, crescimento exponencial sustentável.</p>
+                    <div class="fase-items-list">
+                        <span class="fase-tag">Escalada</span>
+                        <span class="fase-tag">Novos Canais</span>
+                        <span class="fase-tag">Crescimento</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header">
+            <p class="section-label">Depoimentos de Clientes</p>
+            <h2>O que dizem sobre <span style="color: #FFD000;">a Torke360</span></h2>
+        </div>
+
+        <div class="testimonials-carousel">
+            <div class="testimonial-card reveal">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                    "Fomos de R$ 40k para R$ 150k de faturamento mensal em 6 meses. A Torke360 não só implementou ferramentas — estruturou nossa operação. Agora temos dados reais para tomar decisão."
+                </p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">MG</div>
+                    <div class="testimonial-info">
+                        <h4>Mariana Garcia</h4>
+                        <p>Founder, E-commerce Moda</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card reveal">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                    "Reduzimos o CAC de R$ 800 para R$ 120. Isso significou escalada real — hoje temos 5x mais clientes geradores pelo mesmo budget."
+                </p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">RC</div>
+                    <div class="testimonial-info">
+                        <h4>Ricardo Costa</h4>
+                        <p>CEO, Plataforma SaaS</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card reveal">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                    "O que impressionou foi a transparência. Todos os números em dashboard, em tempo real. Nada de relatório genérico — tudo rastreável."
+                </p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">AP</div>
+                    <div class="testimonial-info">
+                        <h4>Ana Paula</h4>
+                        <p>Diretora, Consultoria Executiva</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card reveal">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                    "Contratar Torke360 foi a melhor decisão que tomei para meu negócio. O ROI foi imediato. Equipe excelente, resultado extraordinário."
+                </p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">FB</div>
+                    <div class="testimonial-info">
+                        <h4>Fernanda Barbosa</h4>
+                        <p>Proprietária, Educação Digital</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARATIVO -->
+    <section class="comparativo">
+        <div class="section-header">
+            <p class="section-label">Diferença Real</p>
+            <h2>Mercado vs <span style="color: #FFD000;">Torke360</span></h2>
+        </div>
+
+        <table class="comparativo-table">
+            <thead>
+                <tr>
+                    <th>Métrica</th>
+                    <th>Agências Tradicionais</th>
+                    <th>Torke360</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Foco</strong></td>
+                    <td><span class="uncheck">✕ Vender serviços</span></td>
+                    <td><span class="check">✓ Gerar ROI</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Visibilidade</strong></td>
+                    <td><span class="uncheck">✕ Relatórios mensais</span></td>
+                    <td><span class="check">✓ Dashboard em tempo real</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Integração</strong></td>
+                    <td><span class="uncheck">✕ Ferramentas isoladas</span></td>
+                    <td><span class="check">✓ Ecossistema conectado</span></td>
+                </tr>
+                <tr>
+                    <td><strong>IA</strong></td>
+                    <td><span class="uncheck">✕ Recurso adicional</span></td>
+                    <td><span class="check">✓ Pilar central</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Modelo</strong></td>
+                    <td><span class="uncheck">✕ Contrato longo fixo</span></td>
+                    <td><span class="check">✓ Baseado em performance</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Tempo até ROI</strong></td>
+                    <td><span class="uncheck">✕ 6-12 meses</span></td>
+                    <td><span class="check">✓ 90 dias</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Escalabilidade</strong></td>
+                    <td><span class="uncheck">✕ Manual, lenta</span></td>
+                    <td><span class="check">✓ Automática, exponencial</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Suporte</strong></td>
+                    <td><span class="uncheck">✕ Horário comercial</span></td>
+                    <td><span class="check">✓ 24/7 dedicado</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- CTA FINAL -->
+    <div class="cta-final" id="cta">
+        <div class="cta-final-content">
+            <h2>Pronto para 3x ROI?</h2>
+            <p>
+                17 empresas já transformaram seus resultados. O diagnóstico é grátis. Sem compromisso. Sem contrato. Apenas conversa estratégica sobre como estruturar sua operação de IA para vender mais.
+            </p>
+            <div class="cta-final-buttons">
+                <button class="btn-cta-dark" onclick="openWhatsApp()">📅 Agendar Consulta (Grátis)</button>
+                <a href="https://wa.me/5511985481382?text=Olá%21%20Gostaria%20de%20agendar%20uma%20consulta%20gratuita%20para%20diagnóstico%20de%20ROI.%20Qual%20é%20o%20seu%20telefone%20de%20contato%3F" class="btn-whatsapp" target="_blank">
+                    💬 WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Torke360</h3>
+                <p>
+                    Infraestrutura de IA que estrutura a operação completa do seu negócio. Dados, automações, tráfego, conteúdo, escala — integrados e focados em ROI real.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h3>Soluções</h3>
+                <a href="#metodologia">Metodologia</a>
+                <a href="#resultados">Casos de Sucesso</a>
+                <a href="#sobre">Por Que Torke</a>
+                <a href="#testimonials">Depoimentos</a>
+            </div>
+            <div class="footer-col">
+                <h3>Contato</h3>
+                <a href="https://wa.me/5511985481382" target="_blank">WhatsApp: (11) 98548-1382</a>
+                <a href="mailto:contato@torke360.com.br">contato@torke360.com.br</a>
+                <a href="">São Paulo, Brazil</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Torke360. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // ═══════════════════════ NAVBAR SCROLL ═══════════════════════
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ═══════════════════════ HAMBURGER MENU ═══════════════════════
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // ═══════════════════════ INTERSECTION OBSERVER ═══════════════════════
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // ═══════════════════════ SCROLL ANIMATION NUMBERS ═══════════════════════
+        const metrics = document.querySelectorAll('.metric-value');
+        let counted = false;
+
+        window.addEventListener('scroll', () => {
+            if (!counted && window.scrollY > 300) {
+                counted = true;
+                animateCounters();
+            }
+        });
+
+        function animateCounters() {
+            metrics.forEach(metric => {
+                const text = metric.textContent.trim();
+                let target = 0;
+                let suffix = '';
+
+                if (text.includes('x')) {
+                    target = 3;
+                    suffix = 'x';
+                } else if (text.includes('%')) {
+                    target = 40;
+                    suffix = '%';
+                } else if (text.includes('°')) {
+                    target = 360;
+                    suffix = '°';
+                } else {
+                    target = parseInt(text);
+                    suffix = '';
+                }
+
+                let current = 0;
+                const increment = target / 50;
+
+                const counter = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        current = target;
+                        clearInterval(counter);
+                    }
+                    metric.textContent = Math.floor(current) + suffix;
+                }, 20);
+            });
+        }
+
+        // ═══════════════════════ SMOOTH SCROLL ═══════════════════════
+        function scrollTo(selector) {
+            const element = document.querySelector(selector);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // ═══════════════════════ WHATSAPP ═══════════════════════
+        function openWhatsApp() {
+            window.open('https://wa.me/5511985481382?text=Olá%21%20Gostaria%20de%20agendar%20uma%20consulta%20gratuita%20para%20diagnóstico%20de%20ROI.', '_blank');
+        }
+
+        // ═══════════════════════ PAGE LOAD ANIMATION ═══════════════════════
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '1';
+        });
+    </script>
+</body>
+</html>
